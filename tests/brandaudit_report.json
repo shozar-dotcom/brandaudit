@@ -1,0 +1,116 @@
+{
+  "url": "https://stripe.com",
+  "generated_at": "2026-04-26 16:15:23",
+  "scores": {
+    "visual": 80,
+    "voice": 85,
+    "overall": 82
+  },
+  "grade": "B — Good",
+  "visual_data": {
+    "url": "https://stripe.com",
+    "colors": {
+      "from_css": [
+        "rgba(153,102,255,.15)",
+        "#332496",
+        "rgba(129,41,223,.2)",
+        "#96f",
+        "#ffd79b",
+        "#6480b2",
+        "#533afd",
+        "#0d253d",
+        "rgba(153,61,240,.05)",
+        "#fc5"
+      ],
+      "from_images": [
+        "#ed9896",
+        "#ea88dd",
+        "#fbad65",
+        "#e9c9e7",
+        "#dcb1e1"
+      ]
+    },
+    "fonts": {
+      "from_css": [
+        "var(--hds-font-family)",
+        "Roboto",
+        "-apple-system",
+        "SourceCodePro",
+        "var(--hds-font-family-code)",
+        "SF Pro Display",
+        "BlinkMacSystemFont",
+        "Segoe UI",
+        "Helvetica Neue",
+        "sohne-var"
+      ],
+      "from_google_fonts": []
+    }
+  },
+  "voice_data": {
+    "url": "https://stripe.com",
+    "tone": {
+      "dominant": "friendly",
+      "scores": {
+        "bold": 0.24,
+        "playful": 0.0,
+        "formal": 0.06,
+        "inspirational": 0.18,
+        "friendly": 3.88
+      }
+    },
+    "sentiment": {
+      "label": "Neutral",
+      "polarity": 0.11,
+      "subjectivity": 0.194
+    },
+    "reading_level": {
+      "score": 38.4,
+      "label": "Difficult"
+    },
+    "keywords": [
+      {
+        "word": "stripe",
+        "count": 53
+      },
+      {
+        "word": "payments",
+        "count": 28
+      },
+      {
+        "word": "business",
+        "count": 12
+      },
+      {
+        "word": "commerce",
+        "count": 12
+      },
+      {
+        "word": "revenue",
+        "count": 11
+      },
+      {
+        "word": "products",
+        "count": 11
+      },
+      {
+        "word": "read",
+        "count": 11
+      },
+      {
+        "word": "tools",
+        "count": 10
+      },
+      {
+        "word": "crypto",
+        "count": 10
+      },
+      {
+        "word": "businesses",
+        "count": 10
+      }
+    ]
+  },
+  "recommendations": [
+    "Your copy is hard to read. Simplify sentences and use shorter words for broader appeal."
+  ]
+}

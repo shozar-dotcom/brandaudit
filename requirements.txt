@@ -1,0 +1,17 @@
+# BrandAudit — Required Libraries
+# Install all with: pip install -r requirements.txt
+
+# Web scraping
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+
+# Image processing & color extraction
+Pillow>=9.0.0
+colorthief>=0.2.1
+
+# (Future modules — uncomment as you build them)
+# transformers>=4.30.0   # voice.py — tone analysis
+# textblob>=0.17.1       # voice.py — sentiment
+# selenium>=4.10.0       # for JavaScript-heavy sites
+# reportlab>=4.0.0       # report.py — PDF export
+# jinja2>=3.1.0          # report.py — HTML export
